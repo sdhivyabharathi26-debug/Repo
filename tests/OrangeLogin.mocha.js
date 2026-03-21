@@ -1,6 +1,6 @@
 const { chromium } = require('playwright');
 const assert = require ('assert');
-const { LoginPage } = require ('../tests/LoginPage');
+const LoginPage = require ('../tests/LoginPage');
 
 describe("OrangeHrm ", function () {
     let browser;
