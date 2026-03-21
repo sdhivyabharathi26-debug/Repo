@@ -26,7 +26,7 @@ describe("OrangeHrm ", function () {
     });
     it("loginPage", async function () {
         // console.log("3. Executing Login Test");
-        await loginPage.goto()
+        await loginPage.openURL();
         await loginPage.login("Admin", "admin123");
         await page.waitForTimeout(2000);
         // Assertion
