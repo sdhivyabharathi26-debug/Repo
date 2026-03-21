@@ -32,4 +32,4 @@ class LoginPage {
     }
 }
 
-module.exports = LoginPage;
+module.exports = class LoginPage {}
